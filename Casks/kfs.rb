@@ -6,25 +6,25 @@ cask "kfs" do
     end
   end
 
-  version "0.5.5"
+  version "0.6.0"
 
   on_macos do
     on_arm do
-      sha256 "74255844da0f0d4b698eef620cb45f74434472c128bf98c2a9ea527837a4289b"
+      sha256 "e4cd02ca5a1ee36180cfd7071d8eca9d322adfb8e4d7264e1031e56dfa3e8517"
       url "https://github.com/fu/kfs/releases/download/v#{version}/kfs_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a8ef1e3ce83997c833b8bbd28df4f4d892f0ddc2504f8b5f624aa2b8aa6ea692"
+      sha256 "6cc9c4b5981594ea67ad3b3ea1bd7f4f3683b6700f499b787f4fe044dda43050"
       url "https://github.com/fu/kfs/releases/download/v#{version}/kfs_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1d7557dbaaa862d3313dfa50585eb1b68d63ad2ccc57266b24b3d2fe45fccd94"
+      sha256 "8f2b7fc3e26100f19c0805d957faec1fecf37a0aa65ecbe822a62ca4fe47caf9"
       url "https://github.com/fu/kfs/releases/download/v#{version}/kfs_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "691e4d55b0d8ccbf75a738282030a0507475289eede756a4dcfe329b0621086c"
+      sha256 "b408ea1a693d2774d94e5eb3febeb2aae773ec70e5209c1cb3fc194244a1d481"
       url "https://github.com/fu/kfs/releases/download/v#{version}/kfs_#{version}_linux_amd64.tar.gz"
     end
   end
